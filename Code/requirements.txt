@@ -1,0 +1,27 @@
+# ============================================================
+# Adaptive Phishing Simulator - Dependencies
+# Python 3.10+
+# ============================================================
+
+# --- Deep Learning & RL ---
+torch>=2.0
+gymnasium>=0.29
+
+# --- LLM Orchestration ---
+langchain>=0.2
+langchain-groq>=0.1
+langchain-community>=0.2
+
+# --- Vector Database & Embeddings ---
+chromadb>=0.4
+sentence-transformers>=2.2
+
+# --- Data Processing ---
+pandas>=2.0
+numpy>=1.24
+
+# --- Visualization ---
+matplotlib>=3.7
+
+# --- Utilities ---
+tqdm>=4.65
